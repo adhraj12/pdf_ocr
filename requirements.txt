@@ -1,0 +1,15 @@
+streamlit
+chromadb
+sentence-transformers
+langchain
+langchain-text-splitters
+fpdf2
+transformers==4.46.3
+torch
+torchvision
+accelerate
+surya-ocr
+qwen-vl-utils
+pymupdf
+Pillow
+python-dotenv

@@ -1,0 +1,20 @@
+# Environments
+.env
+
+# Chroma vector database
+chroma_db/
+chroma.sqlite3
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit
+.streamlit/
+
+# Temporary files or output
+*.pdf
+*.log
+.DS_Store
